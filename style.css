@@ -1,0 +1,1199 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap');:root{--cream:#f3e6c9;--paper:#fbf2df;--ink:#191914;--blue:#304c9c;--orange:#d9824d;--muted:#817563}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button,input,select{font:inherit}.nav{height:75px;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:0 5%;position:sticky;top:0;z-index:20}.brand{font:900 27px "Barlow Condensed";line-height:.8;letter-spacing:-1px}.brand span,.login-brand span{color:var(--orange)}.brand small{display:block;font:700 7px "DM Sans";letter-spacing:1.5px;margin-top:8px;color:#c4b9a4}.nav nav{display:flex;gap:20px;font-size:9px;font-weight:900;letter-spacing:.8px}.nav nav a:hover{color:var(--orange)}.profile{width:34px;height:34px;border-radius:50%;background:var(--orange);border:0;font-size:10px;font-weight:900}.hamb{display:none;background:none;color:white;border:0}.btn{padding:13px 17px;border:0;font-size:9px;font-weight:900;letter-spacing:.7px;cursor:pointer;display:inline-flex;align-items:center;gap:12px;transition:.2s}.btn:hover{transform:translateY(-3px);box-shadow:0 7px 18px #0002}.btn.cream{background:var(--paper);color:var(--ink)}.btn.dark{background:var(--ink);color:var(--paper)}.full{width:100%;justify-content:center}.eyebrow{font-size:9px;letter-spacing:1.8px;font-weight:900;color:var(--orange);margin:0 0 15px}.page-hero{margin:0 5%;min-height:350px;padding:55px 6%;display:grid;grid-template-columns:1fr 1fr;align-items:center;overflow:hidden;position:relative}.page-hero.blue{background:var(--blue);color:var(--paper)}.page-hero.orange{background:var(--orange)}.page-hero h1{font:900 clamp(48px,6vw,75px)/.88 "Barlow Condensed";letter-spacing:-1px;margin:0 0 20px}.page-hero h1 em{color:var(--orange);font-style:normal}.page-hero.orange h1 span,.page-hero.product-hero h1 span{color:var(--blue)}.page-hero p:not(.eyebrow){font-size:12px;line-height:1.8;max-width:460px;margin-bottom:25px}.hero-stack{height:260px;position:relative}.float-doc{position:absolute;background:var(--paper);color:var(--ink);padding:20px;width:210px;box-shadow:0 18px 30px #1113;transform:rotate(-5deg);animation:float 5s ease-in-out infinite}.float-doc b{display:block;font:700 22px "Barlow Condensed";margin-top:9px}.float-doc small{display:block;font-size:9px;color:var(--muted);margin-top:5px}.orange-doc{background:#e7bd91;top:95px;right:15%;transform:rotate(4deg);animation-delay:-2s}.blue-doc{background:#d4dcef;top:160px;left:20%;transform:rotate(3deg);animation-delay:-1s}.section{padding:70px 5%}.heading{display:flex;justify-content:space-between;align-items:end;gap:20px}.section h2,.bins h2{font:900 53px/.9 "Barlow Condensed";margin:0}.section h2 span,.bins h2 span{color:var(--orange)}.muted{font-size:11px;color:var(--muted);margin:16px 0 25px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.stats article{background:#fff9eb;border:1px solid #e6d9bf;padding:20px;display:flex;flex-direction:column;gap:8px;transition:.25s}.stats article:hover{transform:translateY(-5px);box-shadow:0 12px 22px #5d4a2512}.stats small{font-size:8px;font-weight:900;letter-spacing:1.1px;color:var(--muted)}.stats strong{font:900 40px "Barlow Condensed"}.stats p{font-size:9px;color:var(--muted);margin:0}.alert-stat{background:#f2dfbd!important}.attention{margin-top:20px;background:#e9d7b4;padding:17px 20px;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:10px}.attention a{font-size:9px;font-weight:900;white-space:nowrap}.feature-links{padding:0 5% 70px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.feature-links a{background:#e8d7b6;padding:25px;transition:.25s}.feature-links a:hover{background:var(--orange);transform:translateY(-5px)}.feature-links small{font-size:8px;letter-spacing:1px;font-weight:900}.feature-links h3{font:900 25px "Barlow Condensed";margin:18px 0}.feature-links p{font-size:10px;line-height:1.6;color:#5d5447}.search{padding:12px;border:1px solid #cdbfa4;background:#fff9eb;font-size:10px;width:230px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.product-hero{background:#e8d7b6}.passport-art{background:var(--blue);color:var(--paper);padding:30px;width:250px;height:200px;margin:auto;font:900 42px/.9 "Barlow Condensed";transform:rotate(5deg);box-shadow:15px 15px 0 var(--orange);display:flex;flex-direction:column;justify-content:center}.passport-art em{color:var(--orange);font-style:normal}.passport-art span{font:800 7px "DM Sans";letter-spacing:1.2px;margin-top:15px}.legend{font-size:8px;font-weight:900;letter-spacing:1px;display:flex;align-items:center;gap:9px}.green-dot,.amber-dot{width:7px;height:7px;background:#4e7d57;border-radius:50%;display:inline-block}.amber-dot{background:#b5792d}.product-track{display:flex;gap:17px;overflow-x:auto;padding:22px 4px 25px;scroll-snap-type:x mandatory;scrollbar-color:var(--orange) #e1d4bc}.product{flex:0 0 265px;height:355px;position:relative;background:#fff8e9;border:1px solid #dfd1b9;overflow:hidden;scroll-snap-align:center;transition:transform .35s,box-shadow .35s;cursor:pointer}.product:hover,.product:focus-within{transform:scale(1.045);box-shadow:0 18px 35px #21180e35;z-index:3}.product>img{width:100%;height:235px;object-fit:cover;display:block;filter:saturate(.82);transition:transform .5s}.product:hover>img{transform:scale(1.07)}.product-info{padding:15px}.product-info small{font-size:7px;letter-spacing:1.1px;font-weight:900;color:var(--muted)}.product-info h3{font:700 23px "Barlow Condensed";margin:6px 0}.product-info p{font-size:9px;color:var(--muted);margin:0 0 10px}.status{font-size:7px;font-weight:900;letter-spacing:.7px;padding:6px 7px;display:inline-block}.status.active,.verified{background:#d8e6d8;color:#356342}.status.soon,.unverified{background:#f3dfbd;color:#966222}.product-hover{position:absolute;inset:0;background:#191914f3;color:var(--paper);padding:23px;display:flex;flex-direction:column;opacity:0;transform:translateY(18px);transition:opacity .3s,transform .3s}.product:hover .product-hover,.product:focus-within .product-hover{opacity:1;transform:translateY(0)}.product-hover>small{color:var(--orange);font-size:8px;font-weight:900;letter-spacing:1.2px}.product-hover h3{font:900 29px "Barlow Condensed";margin:18px 0}.product-hover p{font-size:10px;color:#c8bfac;margin:6px 0}.product-hover b{color:white}.product-hover .btn{margin-top:auto;justify-content:center}.track-controls{display:flex;justify-content:end;align-items:center;gap:9px;font-size:8px;font-weight:900;color:var(--muted)}.track-controls span{margin-right:auto;letter-spacing:1px}.track-controls button{width:35px;height:35px;border:1px solid var(--ink);background:transparent;font-size:17px;cursor:pointer}.track-controls button:hover{background:var(--orange)}.bins{margin-top:70px}.bins-head{display:flex;align-items:end;justify-content:space-between;gap:20px}.bin-tabs{display:flex;flex-wrap:wrap;gap:0}.bin-tabs button{border:1px solid var(--ink);background:transparent;padding:9px 12px;font-size:8px;font-weight:900;cursor:pointer}.bin-tabs button.selected,.bin-tabs button:hover{background:var(--orange)}.bin-shelf{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:25px}.bin{background:#d4b993;padding:10px 10px 15px;transition:.25s;display:flex;flex-direction:column;gap:8px}.bin:hover{transform:translateY(-7px);box-shadow:0 10px 20px #0002}.bin img{height:155px;width:100%;object-fit:cover;mix-blend-mode:multiply}.bin span{font-size:7px;letter-spacing:1px;font-weight:900;color:#6c5945}.bin b{font:700 20px "Barlow Condensed"}.passport-banner{background:var(--ink);color:var(--paper);padding:55px 8%;display:flex;justify-content:space-between;align-items:center;gap:30px}.passport-banner h2{font:900 45px/.9 "Barlow Condensed";margin:0}.passport-banner h2 em{color:var(--orange);font-style:normal}.passport-banner p:not(.eyebrow){font-size:10px;line-height:1.7;max-width:450px;color:#bfb5a3}.document-list{margin-top:25px;border-top:1px solid #d9cbb3}.doc{display:grid;grid-template-columns:40px 1fr auto 30px;gap:15px;align-items:center;padding:17px 10px;border-bottom:1px solid #d9cbb3;transition:.2s}.doc:hover{background:#fff8e9;transform:translateX(4px)}.doc-icon{width:34px;height:34px;display:grid;place-items:center;background:#d8e4d8;color:#356342;font-size:17px}.doc-icon.orange{background:#f0d0b8;color:#a05e35}.doc-icon.blue{background:#d6dfef;color:var(--blue)}.doc b{font-size:11px;display:block}.doc small{font-size:9px;color:var(--muted);display:block;margin-top:5px}.verified,.unverified{font-size:7px;font-weight:900;letter-spacing:.7px;padding:6px;white-space:nowrap}.doc button{border:0;background:none;cursor:pointer}.ocr-panel{margin-top:35px;background:#e8d7b6;padding:30px}.ocr-panel>span{font-size:8px;letter-spacing:1.3px;font-weight:900;color:#9b6235}.ocr-panel h2{font:900 35px "Barlow Condensed";margin:15px 0}.ocr-panel p{font-size:10px;line-height:1.7;max-width:700px}.folder-art{width:210px;height:180px;background:var(--paper);border:4px solid var(--ink);margin:auto;display:grid;place-content:center;text-align:center;font-size:50px;transform:rotate(6deg);box-shadow:15px 15px 0 #0002}.folder-art small{font:900 20px/.9 "Barlow Condensed"}.big-total{background:var(--paper);color:var(--ink);padding:28px;display:flex;flex-direction:column;gap:10px;transform:rotate(-4deg);width:240px;margin:auto}.big-total small{font-size:8px;letter-spacing:1px;font-weight:900}.big-total strong{font:900 45px "Barlow Condensed"}.big-total span{font-size:9px;color:var(--muted)}.subscription-list,.transaction-list{margin-top:25px}.subscription-list article,.transaction-list article{display:grid;grid-template-columns:50px 1.3fr auto 1fr 1fr;gap:15px;align-items:center;padding:20px;border-bottom:1px solid #ddcfb7;background:#fff8e9;transition:.2s}.subscription-list article:hover,.transaction-list article:hover{transform:translateX(4px);background:#f1e1c5}.service,.txn-icon{width:42px;height:42px;display:grid;place-items:center;background:#191914;color:white;font-size:22px;font-weight:900}.netflix{color:#e22}.spotify{color:#64d37a}.cloud{background:#c6d4ed;color:var(--blue)}.subscription-list h3{font-size:12px;margin:0 0 5px}.subscription-list small,.subdate small,.mandate small{display:block;font-size:8px;color:var(--muted)}.subdate b,.mandate b{font-size:9px;display:block;margin-top:5px}.transaction-list article{grid-template-columns:42px 1fr auto auto}.transaction-list b{font-size:11px}.transaction-list small{display:block;font-size:9px;color:var(--muted);margin-top:5px}.transaction-list strong{font:900 22px "Barlow Condensed"}.orange-txn{background:var(--orange)}.blue-txn{background:var(--blue)}.receipt-art{background:var(--paper);color:var(--ink);padding:28px;width:255px;display:flex;flex-direction:column;gap:12px;transform:rotate(3deg);box-shadow:15px 15px 0 #0002}.receipt-art small{font-size:8px;letter-spacing:1px;font-weight:900}.receipt-art strong{font:900 38px "Barlow Condensed"}.receipt-art span{font-size:10px;font-weight:900}.receipt-art i{font-size:8px;font-style:normal;color:var(--blue);font-weight:900}.calendar-art{background:var(--paper);color:var(--ink);width:190px;height:190px;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:12px 12px 0 var(--orange);transform:rotate(5deg)}.calendar-art b{font:900 75px "Barlow Condensed"}.calendar-art small{font-size:9px;font-weight:900;letter-spacing:1px;text-align:center}.calendar-art i{color:var(--orange);font-size:25px;margin-top:10px}.timeline{margin-top:25px;border-left:2px solid #d8c6a5;margin-left:20px}.timeline-item{display:grid;grid-template-columns:55px 1fr auto;gap:20px;align-items:center;padding:18px 0 18px 25px;position:relative;border-bottom:1px solid #e1d4bc}.timeline-item:before{content:"";position:absolute;left:-7px;width:12px;height:12px;border-radius:50%;background:var(--blue);border:2px solid var(--paper)}.timeline-item.urgent:before{background:var(--orange)}.date{background:#e8d7b6;text-align:center;width:48px;padding:7px}.date b{display:block;font:900 25px "Barlow Condensed"}.date small{font-size:8px;font-weight:900}.timeline-item h3{font-size:12px;margin:0 0 5px}.timeline-item p{font-size:10px;color:var(--muted);margin:0 0 5px}.timeline-item>div:nth-child(2)>small{font-size:8px;color:var(--muted)}.pill{font-size:7px;font-weight:900;letter-spacing:.8px;background:#e6d5b4;padding:7px 9px}footer{background:var(--ink);color:var(--paper);padding:30px 5%;display:flex;justify-content:space-between;font-size:8px;font-weight:900;letter-spacing:1px}footer a{color:var(--orange)}.modal-backdrop{position:fixed;inset:0;background:#161611b8;z-index:80;display:none;place-items:center;padding:20px}.modal-backdrop.show{display:grid;animation:fade .2s}.modal{background:var(--paper);padding:35px;width:min(430px,100%);position:relative;animation:rise .3s}.modal.wide{width:min(650px,100%)}.close{position:absolute;right:18px;top:10px;background:none;border:0;font-size:28px;cursor:pointer}.modal h2{font:900 42px "Barlow Condensed";margin:0 0 15px}.modal h3{font:900 23px "Barlow Condensed"}.modal p:not(.eyebrow){font-size:11px;line-height:1.7;color:var(--muted)}.modal input,.modal select{display:block;width:100%;padding:12px;margin:12px 0;border:1px solid #cdbfa4;background:#fff9eb;font-size:11px}.modal .btn{width:100%;justify-content:center;margin-top:12px}.passport-details{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;background:#e8d7b6;padding:20px}.passport-details small{font-size:7px;letter-spacing:1px;color:var(--muted);display:block;margin-bottom:6px}.passport-details b{font-size:10px}.vault-page{background:#191914;color:var(--paper);min-height:100vh;overflow-x:hidden}.vault-stage{height:100vh;min-height:650px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;background:radial-gradient(ellipse at center,#33352d 0,#191914 65%);overflow:hidden}.vault-glow{position:absolute;width:500px;height:500px;border:1px solid #d9824d20;border-radius:50%;animation:pulse 5s infinite}.vault-brand{position:absolute;top:35px;left:5%;font:900 28px "Barlow Condensed";letter-spacing:-1px}.vault-brand span{color:var(--orange)}.vault-brand small{display:block;font:800 7px "DM Sans";letter-spacing:1.5px;color:#bfb5a3;margin-top:7px}.vault{width:220px;height:220px;border-radius:50%;border:15px solid #6d6659;background:radial-gradient(circle,#282820 0 56%,#b5a58a 57% 61%,#4d493f 62% 100%);box-shadow:0 0 0 12px #282720,0 0 60px #d9824d20;position:relative;cursor:pointer;transition:transform .7s;z-index:2}.vault:hover{transform:scale(1.05) rotate(5deg)}.vault-ring{position:absolute;inset:17px;border:3px solid #c6b79a;border-radius:50%;box-shadow:inset 0 0 20px #0008}.vault-wheel{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:70px;height:70px;border-radius:50%;border:6px solid #b7a78c;color:#d5c5a7;display:grid;place-items:center;font-size:38px;transition:transform .7s}.vault-label{position:absolute;bottom:22px;left:0;right:0;font-size:8px;letter-spacing:1.5px;font-weight:900;color:#d5c5a7}.vault-stage h1{font:900 47px/.85 "Barlow Condensed";text-align:center;margin:35px 0 12px;letter-spacing:-1px}.vault-stage h1 em{color:var(--orange);font-style:normal}.vault-stage>p{font-size:11px;color:#bfb5a3;text-align:center;max-width:350px;line-height:1.7}.unlock-btn{background:var(--orange);border:0;padding:15px 22px;font-size:9px;font-weight:900;letter-spacing:1px;margin-top:15px;cursor:pointer;transition:.25s}.unlock-btn:hover{transform:translateY(-4px)}.vault-foot{position:absolute;bottom:25px;font-size:8px;letter-spacing:1.5px;color:#877d6c}.vault-stage.opening .vault{transform:rotate(130deg) scale(1.6);opacity:0}.vault-stage.opening>*:not(.vault){opacity:0;transition:opacity .3s}.login-screen{display:none;min-height:100vh;background:var(--paper);color:var(--ink);grid-template-columns:1fr 1fr}.login-screen.show{display:grid;animation:fade .7s}.login-art{background:var(--blue);color:var(--paper);padding:40px 9%;position:relative;overflow:hidden}.login-brand{font:900 28px "Barlow Condensed"}.login-brand span{color:var(--orange)}.login-copy{position:absolute;top:30%;left:9%}.login-copy p{font-size:8px;letter-spacing:1.4px;font-weight:900;color:var(--orange)}.login-copy h2{font:900 60px/.85 "Barlow Condensed";margin:20px 0}.login-copy h2 em{font-style:normal;color:var(--orange)}.login-copy small{font-size:10px;line-height:1.7;color:#d3d9e8}.login-stamp{position:absolute;bottom:50px;right:40px;border:2px dashed var(--ink);border-radius:50%;background:#e9c28e;color:var(--ink);width:105px;height:105px;display:grid;place-content:center;text-align:center;font:900 15px "Barlow Condensed";transform:rotate(12deg)}.login-form{padding:70px 12%;display:flex;flex-direction:column;justify-content:center}.login-form h1{font:900 54px/.85 "Barlow Condensed";margin:0}.login-form h1 em{color:var(--orange);font-style:normal}.login-form>p:not(.eyebrow){font-size:11px;color:var(--muted);margin:18px 0 25px}.login-form>label{font-size:9px;font-weight:900;margin:12px 0}.login-form input[type=email],.login-form input[type=password]{display:block;width:100%;padding:13px;margin-top:7px;border:1px solid #cdbfa4;background:#fff9eb;font-size:11px}.login-options{display:flex;justify-content:space-between;align-items:center;font-size:9px;margin:8px 0 20px}.remember{display:flex;align-items:center;gap:6px}.login-options a{color:var(--blue)}.demo-note{font-size:8px;text-align:center;color:var(--muted);margin-top:15px;letter-spacing:1px}.security{font-size:9px;text-align:center;color:var(--muted);margin-top:35px}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes float{0%,100%{translate:0 0;rotate:-2deg}50%{translate:0 -10px;rotate:2deg}}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes pulse{0%,100%{transform:scale(.95);opacity:.2}50%{transform:scale(1.08);opacity:.7}}
+@media(max-width:950px){.nav nav{gap:10px;font-size:8px}.stats{grid-template-columns:repeat(2,1fr)}.feature-links{grid-template-columns:repeat(2,1fr)}.bin-shelf{grid-template-columns:repeat(3,1fr)}.subscription-list article{grid-template-columns:45px 1fr auto}.subdate,.mandate{grid-column:2/-1}.transaction-list article{grid-template-columns:40px 1fr auto}.transaction-list .verified,.transaction-list .unverified{display:none}}
+@media(max-width:650px){.nav nav{display:none;position:absolute;top:75px;left:0;right:0;background:var(--ink);padding:22px;flex-direction:column}.nav nav.show{display:flex}.hamb{display:block}.profile{margin-left:auto;margin-right:14px}.page-hero{grid-template-columns:1fr;padding:40px 6%;gap:25px}.hero-stack{height:210px}.section{padding:50px 5%}.section h2{font-size:43px}.heading,.bins-head{align-items:start;flex-direction:column}.stats{gap:8px}.stats article{padding:14px}.stats strong{font-size:32px}.attention{align-items:start;flex-direction:column}.feature-links{grid-template-columns:1fr;padding-bottom:50px}.product{flex-basis:245px}.bin-shelf{grid-template-columns:repeat(2,1fr)}.bin img{height:120px}.passport-banner{align-items:start;flex-direction:column}.doc{grid-template-columns:35px 1fr 25px}.doc .verified,.doc .unverified{display:none}.subscription-list article{grid-template-columns:40px 1fr}.subscription-list .verified,.subdate,.mandate{grid-column:2}.timeline-item{grid-template-columns:45px 1fr}.timeline-item .pill{display:none}.passport-details{grid-template-columns:1fr 1fr}.login-screen.show{grid-template-columns:1fr}.login-art{min-height:300px}.login-copy{top:25%}.login-copy h2{font-size:40px}.login-stamp{width:70px;height:70px;font-size:11px;bottom:20px;right:20px}.login-form{padding:45px 8%}.vault-stage h1{font-size:40px}}
+
+/* V2.1 refinements: softer editorial typography, photographic vault, motion shelves and tactile file bins */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Barlow+Condensed:wght@500;600;700&display=swap');
+body{font-family:'Manrope','DM Sans',sans-serif;font-weight:500;letter-spacing:-.12px}
+.nav nav,.btn,.eyebrow,.stats small,.feature-links small,.legend,.track-controls,.bin-tabs button,.doc small,.verified,.unverified,.vault-label,.vault-foot,.unlock-btn{font-weight:700;letter-spacing:.45px}
+.brand,.page-hero h1,.section h2,.bins h2,.feature-links h3,.product-info h3,.product-hover h3,.passport-banner h2,.ocr-panel h2,.modal h2,.modal h3,.vault-stage h1,.login-copy h2,.login-form h1,.folder-art small,.big-total strong{font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:-.35px}
+.product-track{overflow:hidden;scrollbar-width:none;mask-image:linear-gradient(90deg,transparent 0,#000 3%,#000 97%,transparent 100%)}
+.product-track::-webkit-scrollbar{display:none}
+.product-track .product{animation:shelf-drift 32s linear infinite;flex-shrink:0}
+.product-track:hover .product,.product-track:focus-within .product{animation-play-state:paused}
+@keyframes shelf-drift{0%{translate:0 0}100%{translate:-1100px 0}}
+/* Real photographed vault door backdrop instead of a synthetic-looking drawn vault */
+.vault-stage{background:linear-gradient(90deg,rgba(17,18,17,.82),rgba(17,18,17,.45),rgba(17,18,17,.82)),url('https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=2000&q=90') center/cover no-repeat}
+.vault-glow{display:none}
+.vault{width:255px;height:255px;border:0;background:linear-gradient(145deg,#a7a49b,#4b4a45 35%,#252622 68%,#77756c);box-shadow:0 0 0 7px #a39c8c,0 0 0 12px #34332e,0 25px 70px #0009;position:relative;isolation:isolate}
+.vault:before{content:'';position:absolute;inset:12px;border-radius:50%;background:radial-gradient(circle at 35% 25%,#bcb8aa,#55554e 28%,#242521 63%,#6b685e 72%,#252622 80%);border:2px solid #c1b9a6;box-shadow:inset 0 3px 12px #fff3,inset 0 -15px 30px #0009}
+.vault:after{content:'';position:absolute;inset:28px;border-radius:50%;border:1px solid #d1c7b5;box-shadow:inset 0 0 0 6px #363630,inset 0 0 0 8px #8d887a}
+.vault-wheel{z-index:2;width:85px;height:85px;border:5px solid #c0b9a8;background:radial-gradient(circle,#4c4c45,#242521);color:#d0c7b6;font-size:0;box-shadow:0 0 0 4px #3d3c36}
+.vault-wheel:before{content:'';width:56px;height:5px;background:#bcb5a3;position:absolute;transform:rotate(0deg);border-radius:3px}
+.vault-wheel:after{content:'';width:5px;height:56px;background:#bcb5a3;position:absolute;border-radius:3px}
+.vault-label{z-index:3;bottom:28px}
+.vault-stage h1{font-size:clamp(42px,5vw,62px);line-height:.92;font-weight:700}
+.vault-stage.opening .vault{transform:rotate(100deg) scale(1.25);opacity:0;filter:blur(2px)}
+.file-bins{margin:65px 0 45px}
+.folder-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px;align-items:start}
+.file-folder{position:relative;min-height:275px;cursor:pointer;outline:none;transition:transform .35s;perspective:900px}
+.folder-tab{position:absolute;top:0;left:0;width:56%;height:32px;background:#c9a77c;border-radius:8px 8px 0 0;padding:8px 10px;font-size:8px;font-weight:800;letter-spacing:1px;color:#5c4935;z-index:1}
+.folder-cover{position:absolute;top:22px;left:0;right:0;min-height:235px;background:#d8bd96;padding:25px 20px;box-shadow:0 10px 18px #3d2b171c;transform-origin:left center;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .3s;z-index:2;border-radius:2px 5px 4px 4px}
+.folder-cover:before{content:'';position:absolute;top:0;left:0;right:0;height:5px;background:#b28e62}
+.folder-cover small{font-size:8px;font-weight:800;letter-spacing:1px;color:#735b3f}
+.folder-cover h3{font:700 31px/.95 'Barlow Condensed';margin:18px 0 12px;color:#28231c}
+.folder-cover p{font-size:9px;line-height:1.6;color:#5e4b37;max-width:180px}
+.folder-count{position:absolute;bottom:18px;left:20px;font-size:8px;font-weight:800;letter-spacing:.8px}
+.blue-cover{background:#cbd5e6}.blue-cover:before{background:#7f91b7}.orange-cover{background:#e2b18b}.orange-cover:before{background:#bf7548}.green-cover{background:#c8d2bd}.green-cover:before{background:#879b7a}
+.folder-inside{position:absolute;inset:24px 0 0;background:#fff9eb;padding:20px 18px 18px 30px;opacity:0;transform:translateX(-12px) scale(.96);transition:opacity .3s,transform .35s;z-index:1;box-shadow:0 10px 20px #0001}
+.folder-inside b{font:700 20px 'Barlow Condensed';display:block;margin-bottom:14px}.folder-inside p{font-size:9px;padding:7px 0;border-bottom:1px solid #e5d8c2;margin:0}.folder-inside span{font-size:8px;color:#8b765c;display:block;margin-top:15px}
+.file-folder:hover,.file-folder:focus-within{transform:translateY(-8px);z-index:4}.file-folder:hover .folder-cover,.file-folder:focus-within .folder-cover{transform:rotateY(-68deg) translateX(-10px);box-shadow:10px 15px 25px #3d2b1728}.file-folder:hover .folder-inside,.file-folder:focus-within .folder-inside{opacity:1;transform:translateX(0) scale(1)}
+@media(max-width:950px){.folder-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.folder-row{grid-template-columns:1fr}.file-folder{min-height:255px}.folder-cover{min-height:220px}.product-track .product{animation-duration:45s}}
+
+/* V2.2: functional folder-to-file browsing */
+.folder-modal .folder-file-list{display:grid;gap:8px;margin:25px 0}
+.folder-file-row{display:grid;grid-template-columns:35px 1fr auto;align-items:center;gap:12px;text-align:left;padding:14px 15px;border:1px solid #dfd0b5;background:#fff9eb;color:var(--ink);cursor:pointer;transition:background .2s,transform .2s,border-color .2s}
+.folder-file-row:hover,.folder-file-row:focus-visible{background:#ead9b9;border-color:var(--orange);transform:translateX(4px);outline:none}
+.file-row-icon{font-size:22px;color:var(--orange)}
+.file-row-main b{display:block;font-size:11px;font-weight:600}
+.file-row-main small{display:block;margin-top:5px;font-size:9px;color:var(--muted)}
+.file-row-arrow{font-size:8px;font-weight:800;letter-spacing:.7px;color:var(--blue)}
+.folder-modal-foot{display:flex;align-items:center;justify-content:space-between;gap:15px;border-top:1px solid #dfd0b5;padding-top:18px}
+.folder-modal-foot span{font-size:8px;letter-spacing:.8px;color:var(--muted)}
+.file-preview-body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:25px 0}
+.file-meta{background:#ead9b9;padding:15px}
+.file-meta small{display:block;font-size:8px;letter-spacing:1px;color:var(--muted);margin-bottom:8px}
+.file-meta b{display:block;font-size:11px;font-weight:600;line-height:1.5}
+@media(max-width:650px){.folder-modal-foot{align-items:flex-start;flex-direction:column}.file-preview-body{grid-template-columns:1fr}}
+
+/* V2.3 typography refinement: softer, warmer, less condensed and shouty */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+body{font-family:'Manrope','DM Sans',sans-serif;font-weight:400;letter-spacing:0;}
+.brand,.page-hero h1,.section h2,.bins h2,.feature-links h3,.product-info h3,.product-hover h3,.passport-banner h2,.ocr-panel h2,.modal h2,.modal h3,.vault-stage h1,.login-copy h2,.login-form h1,.folder-art small,.big-total strong,.float-doc b,.stats strong,.receipt-art strong,.calendar-art b,.date b{font-family:'DM Sans','Manrope',sans-serif;font-weight:600;letter-spacing:-.7px;}
+.page-hero h1{font-size:clamp(39px,5.2vw,63px);line-height:1.02;letter-spacing:-1.6px;}
+.section h2,.bins h2{font-size:clamp(35px,4.2vw,48px);line-height:1.08;letter-spacing:-1.2px;}
+.feature-links h3,.product-info h3,.product-hover h3,.modal h2,.modal h3,.ocr-panel h2{letter-spacing:-.45px;}
+.nav nav,.btn,.eyebrow,.stats small,.feature-links small,.legend,.track-controls,.bin-tabs button,.doc small,.verified,.unverified,.vault-label,.vault-foot,.unlock-btn{font-weight:600;letter-spacing:.35px;}
+.product-hover h3{font-size:25px;font-weight:600;}
+.passport-banner h2,.vault-stage h1,.login-copy h2,.login-form h1{font-weight:600;letter-spacing:-1.2px;line-height:1.02;}
+.vault-stage h1{font-size:clamp(35px,4.4vw,52px);}
+.login-copy h2,.login-form h1{font-size:clamp(40px,4.5vw,54px);}
+.modal h2{font-size:34px;font-weight:600;}
+.float-doc b{font-size:19px;font-weight:600;}
+.stats strong,.receipt-art strong,.calendar-art b,.date b{font-weight:600;}
+
+/* V2.4 — cinematic, tactile vault-door opening */
+.vault-stage{isolation:isolate;perspective:1500px}
+.vault-stage:before{content:"";position:absolute;width:min(72vw,780px);height:min(72vw,780px);max-height:78vh;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#161914 0 48%,#35372f 49% 52%,#171914 53% 65%,transparent 66%);box-shadow:0 0 0 10px #292a24,0 0 0 15px #827b6c,0 0 0 20px #272821,0 25px 90px #000b;z-index:0;opacity:.95}
+.vault{width:min(62vw,590px);height:min(62vw,590px);max-height:64vh;aspect-ratio:1;border-radius:50%;padding:0;border:0;background:transparent;box-shadow:none;perspective:1500px;cursor:pointer;position:relative;z-index:2;transform-style:preserve-3d;transition:filter .35s}
+.vault:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.vault-frame{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#a8a18e 0 60%,#49483f 61% 65%,#1e201b 66% 100%);box-shadow:inset 0 0 0 5px #c1b8a4,inset 0 0 0 13px #34352d,0 0 0 6px #33342d,0 15px 35px #0009}
+.vault-interior{position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle at 55% 50%,#b18b58 0,#57452e 18%,#171914 54%,#090b09 72%);box-shadow:inset 0 0 55px #000;opacity:0;transition:opacity .7s .3s}
+.vault-door{position:absolute;inset:3%;border-radius:50%;transform-origin:8% 50%;transform-style:preserve-3d;background:radial-gradient(circle at 34% 25%,#8f8d80,#55564d 28%,#292b25 57%,#4b4b42 72%,#1b1c18 100%);border:9px solid #aaa28f;box-shadow:inset 0 0 0 4px #262720,inset 0 0 0 10px #817b6c,inset 0 12px 25px #fff2,inset 0 -22px 40px #000a,0 7px 20px #0009;transition:transform 1.65s cubic-bezier(.2,.7,.15,1),filter .5s;backface-visibility:hidden}
+.vault-door:before{content:"";position:absolute;inset:6%;border-radius:50%;border:2px solid #b5ad9b;box-shadow:inset 0 0 0 6px #34352d,inset 0 0 0 8px #827c6e,0 0 0 1px #292a24}
+.vault-door:after{content:"";position:absolute;inset:13%;border-radius:50%;border:1px solid #d1c5ac55;box-shadow:inset 0 0 30px #0008}
+.vault-ring{position:absolute;inset:23%;border:5px solid #b9b19e;border-radius:50%;box-shadow:inset 0 0 0 5px #393a32,inset 0 0 0 8px #777365,0 0 0 2px #20211c;z-index:2}
+.vault-wheel{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:25%;height:25%;border-radius:50%;border:7px solid #aaa28f;background:radial-gradient(circle,#5c5b51,#252620 70%);box-shadow:0 0 0 5px #34352d,0 0 0 8px #8a8475,inset 0 4px 10px #fff3,inset 0 -10px 15px #0009;z-index:3;font-size:0;transition:transform .8s}
+.vault-wheel i{position:absolute;left:50%;top:5%;height:90%;width:7px;background:linear-gradient(90deg,#6e6b60,#d0c7b4,#69665c);border-radius:4px;transform:translateX(-50%);box-shadow:0 0 2px #000}
+.vault-wheel b{position:absolute;top:50%;left:5%;width:90%;height:7px;background:linear-gradient(#6e6b60,#d0c7b4,#69665c);border-radius:4px;transform:translateY(-50%);box-shadow:0 0 2px #000}
+.vault-bolts{position:absolute;inset:11%;border-radius:50%;z-index:2;background:radial-gradient(circle at 50% 0,#c5bca8 0 7px,transparent 8px),radial-gradient(circle at 50% 100%,#c5bca8 0 7px,transparent 8px),radial-gradient(circle at 0 50%,#c5bca8 0 7px,transparent 8px),radial-gradient(circle at 100% 50%,#c5bca8 0 7px,transparent 8px),radial-gradient(circle at 15% 15%,#c5bca8 0 6px,transparent 7px),radial-gradient(circle at 85% 15%,#c5bca8 0 6px,transparent 7px),radial-gradient(circle at 15% 85%,#c5bca8 0 6px,transparent 7px),radial-gradient(circle at 85% 85%,#c5bca8 0 6px,transparent 7px)}
+.vault-door-mark{position:absolute;bottom:12%;left:0;right:0;text-align:center;font:600 10px 'Manrope',sans-serif;letter-spacing:2px;color:#d1c7b4;z-index:4;text-shadow:0 2px 5px #000}
+.vault-door-mark small{display:block;font:500 6px 'Manrope',sans-serif;letter-spacing:3px;margin-top:5px;color:#9d9584}
+.vault-label{bottom:18px;font-size:8px;letter-spacing:2px;color:#d6cbb6;text-shadow:0 2px 8px #000}
+.vault-stage.opening .vault-door{transform:rotateY(-112deg) translateZ(35px);filter:brightness(.75)}
+.vault-stage.opening .vault-wheel{transform:translate(-50%,-50%) rotate(540deg)}
+.vault-stage.opening .vault-interior{opacity:1}
+.vault-stage.opening .vault-frame{filter:brightness(.7)}
+.vault-stage.opening .vault{filter:drop-shadow(0 0 30px #d9824d30)}
+.vault-stage.opening>*:not(.vault){opacity:0;transition:opacity .5s}
+@media(max-width:650px){.vault{width:min(78vw,420px);height:min(78vw,420px);max-height:48vh}.vault-stage:before{width:88vw;height:88vw}.vault-door{border-width:6px}.vault-wheel{border-width:4px}.vault-wheel i,.vault-wheel b{width:5px;height:85%}.vault-door-mark{font-size:8px}.vault-label{bottom:10px}}
+@media(prefers-reduced-motion:reduce){.vault-door,.vault-wheel,.vault-interior{transition-duration:.25s}}
+
+/* ============================================================
+   V2.5 — Realistic cinematic vault door
+   Heavy circular steel door, multi-spoke wheel, bolts,
+   proper 3D hinge swing. Warm metal tones to match तराना.
+   Pure CSS, no extra assets.
+   ============================================================ */
+
+.vault-page {
+  background: #121310;
+  color: var(--paper);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.vault-stage {
+  height: 100vh;
+  min-height: 640px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  isolation: isolate;
+  perspective: 1600px;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 45%, #2a2c24 0%, #121310 70%);
+  overflow: hidden;
+}
+
+/* Outer architectural ring / frame behind the door */
+.vault-stage::before {
+  content: "";
+  position: absolute;
+  width: min(78vw, 720px);
+  height: min(78vw, 720px);
+  max-height: 80vh;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle,
+      #0e100e 0% 46%,
+      #3a3c34 47% 50%,
+      #1a1c18 51% 58%,
+      #4a4c42 59% 61%,
+      #121310 62% 100%);
+  box-shadow:
+    0 0 0 8px #2a2b25,
+    0 0 0 14px #7a7466,
+    0 0 0 22px #1e1f1a,
+    0 30px 100px rgba(0,0,0,0.75);
+  z-index: 0;
+  opacity: 0.97;
+}
+
+.vault-glow {
+  display: none;
+}
+
+.vault-brand {
+  position: absolute;
+  top: 32px;
+  left: 5%;
+  font: 700 26px "DM Sans", sans-serif;
+  letter-spacing: -0.8px;
+  z-index: 5;
+}
+.vault-brand span { color: var(--orange); }
+.vault-brand small {
+  display: block;
+  font: 600 7px "Manrope", sans-serif;
+  letter-spacing: 1.6px;
+  color: #a89f8c;
+  margin-top: 6px;
+}
+
+/* The interactive vault button */
+.vault {
+  width: min(58vw, 520px);
+  height: min(58vw, 520px);
+  max-height: 58vh;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+  transform-style: preserve-3d;
+  transition: filter 0.4s ease, transform 0.4s ease;
+}
+.vault:hover {
+  transform: translateY(-4px);
+  filter: brightness(1.06);
+}
+.vault:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 8px;
+}
+
+/* Fixed outer frame (stays put when door opens) */
+.vault-frame {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 40% 30%,
+      #b0a898 0%,
+      #6a685c 25%,
+      #3a3a32 55%,
+      #1c1d18 100%);
+  box-shadow:
+    inset 0 0 0 4px #c8bfae,
+    inset 0 0 0 14px #2e2f28,
+    0 0 0 5px #2a2b25,
+    0 18px 45px rgba(0,0,0,0.55);
+  transition: filter 0.6s ease;
+}
+
+/* Warm interior revealed when door opens */
+.vault-interior {
+  position: absolute;
+  inset: 5%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 55% 48%,
+      #c9a06a 0%,
+      #7a5c38 16%,
+      #2a2218 42%,
+      #0c0d0b 70%);
+  box-shadow: inset 0 0 60px #000;
+  opacity: 0;
+  transition: opacity 0.9s ease 0.45s;
+  z-index: 1;
+}
+
+/* The swinging door itself */
+.vault-door {
+  position: absolute;
+  inset: 2.5%;
+  border-radius: 50%;
+  transform-origin: 7% 50%;
+  transform-style: preserve-3d;
+  background:
+    radial-gradient(circle at 32% 22%,
+      #9a978a 0%,
+      #5e5e54 22%,
+      #2e3029 52%,
+      #4a4a42 68%,
+      #1a1b16 100%);
+  border: 10px solid #b0a898;
+  box-shadow:
+    inset 0 0 0 3px #242520,
+    inset 0 0 0 11px #7a7568,
+    inset 0 14px 28px rgba(255,255,255,0.12),
+    inset 0 -26px 48px rgba(0,0,0,0.55),
+    0 8px 24px rgba(0,0,0,0.45);
+  transition:
+    transform 1.9s cubic-bezier(0.22, 0.75, 0.18, 1),
+    filter 0.55s ease;
+  backface-visibility: hidden;
+  z-index: 3;
+}
+
+/* Inner concentric rings on the door face */
+.vault-door::before {
+  content: "";
+  position: absolute;
+  inset: 5%;
+  border-radius: 50%;
+  border: 2px solid #b8b09e;
+  box-shadow:
+    inset 0 0 0 5px #2e2f28,
+    inset 0 0 0 8px #7a7568,
+    0 0 0 1px #1e1f1a;
+}
+.vault-door::after {
+  content: "";
+  position: absolute;
+  inset: 12%;
+  border-radius: 50%;
+  border: 1px solid rgba(209, 197, 172, 0.35);
+  box-shadow: inset 0 0 35px rgba(0,0,0,0.45);
+}
+
+/* Central ring around the wheel */
+.vault-ring {
+  position: absolute;
+  inset: 22%;
+  border: 5px solid #b4ac9a;
+  border-radius: 50%;
+  box-shadow:
+    inset 0 0 0 4px #35362e,
+    inset 0 0 0 8px #726c5e,
+    0 0 0 2px #1c1d18;
+  z-index: 4;
+}
+
+/* Heavy multi-spoke wheel */
+.vault-wheel {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 26%;
+  height: 26%;
+  border-radius: 50%;
+  border: 7px solid #b0a898;
+  background: radial-gradient(circle at 40% 35%, #6a695f, #252620 72%);
+  box-shadow:
+    0 0 0 4px #32332c,
+    0 0 0 8px #8a8475,
+    inset 0 5px 12px rgba(255,255,255,0.18),
+    inset 0 -12px 18px rgba(0,0,0,0.55);
+  z-index: 5;
+  font-size: 0;
+  transition: transform 1.65s cubic-bezier(0.3, 0.1, 0.2, 1);
+}
+
+/* Four spokes */
+.vault-wheel i,
+.vault-wheel b {
+  position: absolute;
+  background: linear-gradient(90deg, #5e5b50, #d4cbb8 45%, #5e5b50);
+  border-radius: 3px;
+  box-shadow: 0 0 3px rgba(0,0,0,0.6);
+}
+.vault-wheel i {
+  left: 50%;
+  top: 6%;
+  height: 88%;
+  width: 7px;
+  transform: translateX(-50%);
+}
+.vault-wheel b {
+  top: 50%;
+  left: 6%;
+  width: 88%;
+  height: 7px;
+  transform: translateY(-50%);
+}
+
+/* Extra diagonal spokes via pseudo on wheel */
+.vault-wheel::before,
+.vault-wheel::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 7px;
+  height: 88%;
+  background: linear-gradient(90deg, #5e5b50, #d4cbb8 45%, #5e5b50);
+  border-radius: 3px;
+  box-shadow: 0 0 3px rgba(0,0,0,0.6);
+  transform-origin: center center;
+}
+.vault-wheel::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.vault-wheel::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+/* Rivet / bolt heads around the door */
+.vault-bolts {
+  position: absolute;
+  inset: 9%;
+  border-radius: 50%;
+  z-index: 4;
+  background:
+    radial-gradient(circle at 50% 0%,   #c8bfae 0 6px, transparent 7px),
+    radial-gradient(circle at 50% 100%, #c8bfae 0 6px, transparent 7px),
+    radial-gradient(circle at 0% 50%,   #c8bfae 0 6px, transparent 7px),
+    radial-gradient(circle at 100% 50%, #c8bfae 0 6px, transparent 7px),
+    radial-gradient(circle at 14% 14%,  #c8bfae 0 5.5px, transparent 6.5px),
+    radial-gradient(circle at 86% 14%,  #c8bfae 0 5.5px, transparent 6.5px),
+    radial-gradient(circle at 14% 86%,  #c8bfae 0 5.5px, transparent 6.5px),
+    radial-gradient(circle at 86% 86%,  #c8bfae 0 5.5px, transparent 6.5px),
+    radial-gradient(circle at 28% 5%,   #c8bfae 0 4.5px, transparent 5.5px),
+    radial-gradient(circle at 72% 5%,   #c8bfae 0 4.5px, transparent 5.5px),
+    radial-gradient(circle at 28% 95%,  #c8bfae 0 4.5px, transparent 5.5px),
+    radial-gradient(circle at 72% 95%,  #c8bfae 0 4.5px, transparent 5.5px);
+  transition: opacity 0.4s ease 0.15s;
+}
+
+.vault-door-mark {
+  position: absolute;
+  bottom: 11%;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font: 600 11px "Manrope", sans-serif;
+  letter-spacing: 2.2px;
+  color: #d4cbb8;
+  z-index: 6;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+  pointer-events: none;
+}
+.vault-door-mark small {
+  display: block;
+  font: 500 6.5px "Manrope", sans-serif;
+  letter-spacing: 3px;
+  margin-top: 5px;
+  color: #9a9280;
+}
+
+.vault-label {
+  position: absolute;
+  bottom: 16px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 8px;
+  letter-spacing: 2.2px;
+  font-weight: 600;
+  color: #cfc5b2;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+  z-index: 6;
+  pointer-events: none;
+}
+
+/* Text + supporting copy */
+.vault-stage h1 {
+  font: 600 clamp(34px, 4.6vw, 52px) / 1.02 "DM Sans", sans-serif;
+  text-align: center;
+  margin: 32px 0 10px;
+  letter-spacing: -1.1px;
+  z-index: 5;
+  position: relative;
+}
+.vault-stage h1 em {
+  color: var(--orange);
+  font-style: normal;
+}
+.vault-stage > p {
+  font-size: 12px;
+  color: #b0a894;
+  text-align: center;
+  max-width: 360px;
+  line-height: 1.7;
+  z-index: 5;
+  position: relative;
+}
+.unlock-btn {
+  background: var(--orange);
+  color: #1a150f;
+  border: 0;
+  padding: 15px 24px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  margin-top: 18px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  z-index: 5;
+  position: relative;
+}
+.unlock-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(217, 130, 77, 0.35);
+}
+.vault-foot {
+  position: absolute;
+  bottom: 22px;
+  font-size: 8px;
+  letter-spacing: 1.6px;
+  color: #7a7264;
+  z-index: 5;
+}
+
+/* ========== OPENING SEQUENCE ========== */
+.vault-stage.opening .vault-door {
+  transform: rotateY(-118deg) translateZ(28px);
+  filter: brightness(0.72);
+}
+.vault-stage.opening .vault-wheel {
+  transform: translate(-50%, -50%) rotate(720deg);
+}
+.vault-stage.opening .vault-bolts {
+  opacity: 0.35;
+}
+.vault-stage.opening .vault-interior {
+  opacity: 1;
+}
+.vault-stage.opening .vault-frame {
+  filter: brightness(0.68);
+}
+.vault-stage.opening .vault {
+  filter: drop-shadow(0 0 40px rgba(217, 130, 77, 0.22));
+}
+.vault-stage.opening > *:not(.vault) {
+  opacity: 0;
+  transition: opacity 0.55s ease;
+  pointer-events: none;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  .vault {
+    width: min(80vw, 400px);
+    height: min(80vw, 400px);
+    max-height: 48vh;
+  }
+  .vault-stage::before {
+    width: 90vw;
+    height: 90vw;
+  }
+  .vault-door {
+    border-width: 7px;
+  }
+  .vault-wheel {
+    border-width: 5px;
+  }
+  .vault-wheel i,
+  .vault-wheel b,
+  .vault-wheel::before,
+  .vault-wheel::after {
+    width: 5px;
+  }
+  .vault-door-mark {
+    font-size: 9px;
+  }
+  .vault-label {
+    bottom: 10px;
+  }
+  .vault-stage h1 {
+    font-size: 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vault-door,
+  .vault-wheel,
+  .vault-interior,
+  .vault-bolts {
+    transition-duration: 0.3s !important;
+  }
+  .vault-stage.opening .vault-wheel {
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+}
+
+/* ============================================================
+   V2.6 — Real video vault door (matches reference style)
+   Full-bleed industrial vault opening video.
+   Text is cleanly layered so nothing overlaps the action.
+   ============================================================ */
+
+.vault-page {
+  background: #0c0d0b;
+  color: var(--paper);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.vault-stage {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #0c0d0b;
+}
+
+/* The real vault video – full cover, cinematic */
+.vault-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  z-index: 0;
+  background: #0c0d0b;
+}
+
+/* Soft vignette + gradient so text is always legible
+   and never sits on top of the spinning wheels / door */
+.vault-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 70% 55% at 50% 48%, transparent 0%, rgba(8,9,7,0.55) 70%, rgba(8,9,7,0.88) 100%),
+    linear-gradient(to bottom, rgba(8,9,7,0.55) 0%, transparent 22%, transparent 68%, rgba(8,9,7,0.75) 100%);
+}
+
+/* Brand – top left, safe zone */
+.vault-brand {
+  position: absolute;
+  top: 28px;
+  left: 5%;
+  z-index: 4;
+  font: 700 24px "DM Sans", sans-serif;
+  letter-spacing: -0.6px;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.7);
+}
+.vault-brand span { color: var(--orange); }
+.vault-brand small {
+  display: block;
+  font: 600 7px "Manrope", sans-serif;
+  letter-spacing: 1.6px;
+  color: #c4b9a4;
+  margin-top: 6px;
+}
+
+/* Center copy – deliberately placed in the lower-middle
+   so it sits in the dark area of the vignette, never on the door */
+.vault-content {
+  position: relative;
+  z-index: 4;
+  text-align: center;
+  max-width: 520px;
+  padding: 0 24px;
+  margin-top: 18vh; /* push content below the main door action */
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.vault-stage h1,
+.vault-content h1 {
+  font: 600 clamp(32px, 5vw, 52px) / 1.05 "DM Sans", sans-serif;
+  letter-spacing: -1.2px;
+  margin: 0 0 14px;
+  text-shadow: 0 3px 18px rgba(0,0,0,0.75);
+}
+.vault-content h1 em {
+  color: var(--orange);
+  font-style: normal;
+}
+
+.vault-content p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #d4cbb8;
+  max-width: 380px;
+  margin: 0 auto 22px;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.6);
+}
+
+.unlock-btn {
+  background: var(--orange);
+  color: #1a150f;
+  border: 0;
+  padding: 16px 28px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.2s;
+  box-shadow: 0 8px 28px rgba(217, 130, 77, 0.35);
+}
+.unlock-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(217, 130, 77, 0.5);
+  background: #e08f5a;
+}
+
+.vault-foot {
+  position: absolute;
+  bottom: 22px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  z-index: 4;
+  font-size: 8px;
+  letter-spacing: 1.6px;
+  color: #9a9080;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.6);
+}
+
+/* Opening state: video plays, text fades cleanly */
+.vault-stage.opening .vault-content,
+.vault-stage.opening .vault-brand,
+.vault-stage.opening .vault-foot {
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.vault-stage.opening .vault-overlay {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 50%, transparent 0%, rgba(8,9,7,0.25) 70%, rgba(8,9,7,0.55) 100%);
+  transition: background 1.2s ease;
+}
+
+/* Hide the old pure-CSS door elements if any remain in DOM */
+.vault,
+.vault-frame,
+.vault-door,
+.vault-wheel,
+.vault-bolts,
+.vault-ring,
+.vault-interior,
+.vault-label,
+.vault-door-mark,
+.vault-glow {
+  display: none !important;
+}
+
+@media (max-width: 650px) {
+  .vault-content {
+    margin-top: 12vh;
+    padding: 0 18px;
+  }
+  .vault-content h1 {
+    font-size: 30px;
+  }
+  .vault-brand {
+    font-size: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vault-video {
+    /* still show first frame / static */
+  }
+  .vault-stage.opening .vault-content {
+    transition-duration: 0.25s;
+  }
+}
+
+/* ============================================================
+   V2.7 — Complete video play + smooth crossfade to login
+   ============================================================ */
+
+.vault-stage {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #0c0d0b;
+  opacity: 1;
+  transition: opacity 0.9s ease;
+}
+
+.vault-stage.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.vault-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  z-index: 0;
+  background: #0c0d0b;
+}
+
+.vault-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 70% 55% at 50% 48%, transparent 0%, rgba(8,9,7,0.5) 70%, rgba(8,9,7,0.85) 100%),
+    linear-gradient(to bottom, rgba(8,9,7,0.5) 0%, transparent 20%, transparent 70%, rgba(8,9,7,0.7) 100%);
+  transition: opacity 0.8s ease;
+}
+
+.vault-stage.opening .vault-overlay {
+  opacity: 0.35;
+}
+
+.vault-brand,
+.vault-content,
+.vault-foot {
+  position: relative;
+  z-index: 4;
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.vault-stage.opening .vault-brand,
+.vault-stage.opening .vault-content,
+.vault-stage.opening .vault-foot {
+  opacity: 0;
+  transform: translateY(16px);
+  pointer-events: none;
+}
+
+.vault-content {
+  margin-top: 16vh;
+  text-align: center;
+  max-width: 520px;
+  padding: 0 24px;
+}
+
+/* Login screen – starts hidden, fades in smoothly */
+.login-screen {
+  display: none;
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+  grid-template-columns: 1fr 1fr;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.85s ease, transform 0.85s ease;
+}
+
+.login-screen.show {
+  display: grid;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Make sure old CSS door is gone */
+.vault,
+.vault-frame,
+.vault-door,
+.vault-wheel,
+.vault-bolts,
+.vault-ring,
+.vault-interior,
+.vault-label,
+.vault-door-mark,
+.vault-glow {
+  display: none !important;
+}
+
+@media (max-width: 900px) {
+  .login-screen.show {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================================
+   V2.8 — Kill old CSS vault + real video sequence
+   Vault door video → Tunnel video → smooth login
+   ============================================================ */
+
+/* Nuclear override: remove every old pure-CSS vault drawing */
+.vault-page .vault,
+.vault-page .vault-frame,
+.vault-page .vault-door,
+.vault-page .vault-wheel,
+.vault-page .vault-bolts,
+.vault-page .vault-ring,
+.vault-page .vault-interior,
+.vault-page .vault-label,
+.vault-page .vault-door-mark,
+.vault-page .vault-glow,
+.vault-stage::before,
+.vault-stage:before,
+.vault-stage::after,
+.vault-stage:after {
+  display: none !important;
+  content: none !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  opacity: 0 !important;
+}
+
+.vault-page {
+  background: #0a0b09;
+  margin: 0;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.vault-stage {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  min-height: 100vh !important;
+  background: #0a0b09 !important;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden !important;
+  z-index: 100;
+  opacity: 1;
+  transition: opacity 0.9s ease;
+  perspective: none !important;
+  isolation: auto !important;
+}
+
+.vault-stage.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Videos fill the entire stage */
+.vault-video {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center;
+  z-index: 0;
+  background: #0a0b09;
+  opacity: 1;
+  transition: opacity 0.6s ease;
+}
+
+/* Tunnel starts hidden, fades in over the vault */
+.tunnel-video {
+  opacity: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.tunnel-video.active {
+  opacity: 1;
+}
+
+.vault-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 75% 60% at 50% 50%, transparent 0%, rgba(6,7,5,0.45) 65%, rgba(6,7,5,0.82) 100%),
+    linear-gradient(to bottom, rgba(6,7,5,0.45) 0%, transparent 18%, transparent 72%, rgba(6,7,5,0.65) 100%);
+  transition: opacity 0.7s ease;
+}
+.vault-stage.opening .vault-overlay {
+  opacity: 0.25;
+}
+
+.vault-brand {
+  position: absolute;
+  top: 28px;
+  left: 5%;
+  z-index: 5;
+  font: 700 24px "DM Sans", sans-serif;
+  letter-spacing: -0.5px;
+  color: #f5efe3;
+  text-shadow: 0 2px 14px rgba(0,0,0,0.8);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.vault-brand span { color: var(--orange); }
+.vault-brand small {
+  display: block;
+  font: 600 7px "Manrope", sans-serif;
+  letter-spacing: 1.5px;
+  color: #c4b9a4;
+  margin-top: 6px;
+}
+
+.vault-content {
+  position: relative;
+  z-index: 5;
+  text-align: center;
+  max-width: 520px;
+  padding: 0 24px;
+  margin-top: 14vh;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.vault-content h1 {
+  font: 600 clamp(32px, 5vw, 52px) / 1.05 "DM Sans", sans-serif;
+  letter-spacing: -1.1px;
+  margin: 0 0 14px;
+  color: #f5efe3;
+  text-shadow: 0 3px 20px rgba(0,0,0,0.75);
+}
+.vault-content h1 em {
+  color: var(--orange);
+  font-style: normal;
+}
+.vault-content p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #d4cbb8;
+  max-width: 380px;
+  margin: 0 auto 22px;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.6);
+}
+
+.unlock-btn {
+  background: var(--orange);
+  color: #1a150f;
+  border: 0;
+  padding: 16px 28px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  cursor: pointer;
+  box-shadow: 0 8px 28px rgba(217,130,77,0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.unlock-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(217,130,77,0.5);
+}
+
+.vault-foot {
+  position: absolute;
+  bottom: 22px;
+  left: 0; right: 0;
+  text-align: center;
+  z-index: 5;
+  font-size: 8px;
+  letter-spacing: 1.6px;
+  color: #9a9080;
+  transition: opacity 0.5s ease;
+}
+
+/* When opening starts, hide UI */
+.vault-stage.opening .vault-brand,
+.vault-stage.opening .vault-content,
+.vault-stage.opening .vault-foot {
+  opacity: 0 !important;
+  transform: translateY(14px);
+  pointer-events: none;
+}
+
+/* Login */
+.login-screen {
+  display: none;
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+  grid-template-columns: 1fr 1fr;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.9s ease, transform 0.9s ease;
+}
+.login-screen.show {
+  display: grid;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 900px) {
+  .login-screen.show { grid-template-columns: 1fr; }
+  .vault-content { margin-top: 10vh; }
+}
+
+/* V2.9 – force videos visible during playback */
+.vault-stage.opening .vault-video#vaultVideo {
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: block !important;
+  z-index: 1 !important;
+}
+.vault-stage.opening .tunnel-video.active {
+  opacity: 1 !important;
+  z-index: 2 !important;
+}
+/* Never hide the stage background while video is playing */
+.vault-stage.opening {
+  background: #0a0b09 !important;
+}
+.vault-stage.opening .vault-overlay {
+  opacity: 0.2 !important;
+}
+
+/* Section navigation: labeled archive pockets with stacked paper inside. */
+.nav:has(nav) { height: 100px; gap: 16px; }
+.nav nav {
+  display: flex;
+  align-items: end;
+  gap: clamp(6px, .9vw, 16px);
+  font: 700 15px/1.15 "Barlow Condensed", "DM Sans", sans-serif;
+  letter-spacing: .025em;
+}
+.nav nav a {
+  --folder: #e3c398;
+  --folder-edge: #ba9162;
+  --insert: #f3e6c9;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  min-height: 72px;
+  min-width: 84px;
+  align-items: end;
+  padding: 36px clamp(7px, 1vw, 16px) 12px;
+  color: var(--ink);
+  text-align: center;
+  transition: transform .18s ease;
+}
+.nav nav a:nth-child(3n+2) { --insert: #cbd6ee; }
+.nav nav a:nth-child(3n) { --insert: #edbb97; }
+.nav nav a::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  inset: 7px 12px 20px;
+  border: 1px solid #b19f83;
+  border-radius: 2px;
+  background:
+    linear-gradient(#46557c55,#46557c55) 13% 23% / 48% 2px no-repeat,
+    repeating-linear-gradient(to bottom,#514c472b 0 1px,transparent 1px 5px) 13% 55% / 64% 13px no-repeat,
+    linear-gradient(var(--insert),var(--paper));
+  box-shadow: -3px -2px #fbf2df, -6px -4px #b78c61, 4px -3px #dfd5c0;
+  transform: rotate(-4deg);
+}
+.nav nav a::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 28px 0 0;
+  border: 1px solid var(--folder-edge);
+  border-radius: 3px;
+  background: linear-gradient(165deg,var(--folder),var(--folder) 65%,var(--folder-edge) 165%);
+  clip-path: polygon(0 0,37% 0,47% 17%,100% 17%,100% 100%,0 100%);
+}
+.nav nav a:hover { --folder: #f0d5ad; color: var(--ink); transform: translateY(-3px); }
+.nav nav a[aria-current="page"] {
+  --folder: var(--blue);
+  --folder-edge: #617bc0;
+  --insert: #edab79;
+  color: var(--paper);
+}
+.nav nav a:focus-visible {
+  outline: 2px solid var(--paper);
+  outline-offset: 3px;
+}
+@media (max-width: 920px) {
+  .nav:has(nav) { height: 75px; gap: 8px; }
+  .nav nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 5%;
+    right: 5%;
+    flex-direction: initial;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    padding: 14px;
+    background: var(--ink);
+    border: 1px solid #c6a67b;
+    box-shadow: 0 10px 20px #19191440;
+  }
+  .nav nav.show { display: grid; }
+  .nav nav a { min-width: 0; padding-inline: 4px; }
+  .nav .profile { margin-left: auto; margin-right: 8px; }
+  .nav .hamb { display: grid; place-items: center; width: 44px; height: 44px; cursor: pointer; }
+  .nav .hamb:focus-visible { outline: 2px solid var(--paper); outline-offset: 2px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav nav a { transition: none; }
+  .nav nav a:hover { transform: none; }
+}
+
+/* V3.0 – warm तराना palette for vault stage */
+.vault-page {
+  background: #1a1610 !important;
+}
+.vault-stage {
+  background: #1a1610 !important;
+}
+.vault-overlay {
+  background:
+    radial-gradient(ellipse 75% 60% at 50% 50%, transparent 0%, rgba(26,20,12,0.4) 65%, rgba(26,20,12,0.82) 100%),
+    linear-gradient(to bottom, rgba(26,20,12,0.4) 0%, transparent 18%, transparent 72%, rgba(26,20,12,0.6) 100%) !important;
+}
+.vault-stage.opening .vault-overlay {
+  opacity: 0.15 !important;
+  background: rgba(26,20,12,0.15) !important;
+}
+/* Warm text shadows */
+.vault-content h1,
+.vault-brand {
+  text-shadow: 0 3px 18px rgba(0,0,0,0.7), 0 0 40px rgba(217,130,77,0.15);
+}
+.unlock-btn {
+  background: #d9824d !important;
+  color: #1a150f !important;
+}
+
+/* V3.1 – original front page colours, green screen removed from video */
+.vault-page {
+  background: #0c0d0b !important;
+}
+.vault-stage {
+  background: #0c0d0b !important;
+}
+.vault-overlay {
+  background:
+    radial-gradient(ellipse 75% 60% at 50% 50%, transparent 0%, rgba(8,9,7,0.45) 65%, rgba(8,9,7,0.82) 100%),
+    linear-gradient(to bottom, rgba(8,9,7,0.45) 0%, transparent 18%, transparent 72%, rgba(8,9,7,0.65) 100%) !important;
+}
+.vault-stage.opening .vault-overlay {
+  opacity: 0.2 !important;
+}

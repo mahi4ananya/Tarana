@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>तराना — Unlock your records</title>
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="readability.css">
+  <link rel="stylesheet" href="vault-scene.css">
+</head>
+<body class="vault-page">
+
+  <main class="vault-intro" id="vaultStage">
+    <div class="vault-shot" aria-hidden="true">
+      <svg id="vaultCamera" viewBox="0 0 880 740" preserveAspectRatio="xMidYMid slice"></svg>
+    </div>
+    <div class="vault-shade" aria-hidden="true"></div>
+    <header class="vault-mast">
+      <div class="vault-wordmark"><img class="brand-mark" src="tarana-wordmark.png" width="184" height="58" alt="तराना" lang="hi"><span class="brand-tagline" lang="hi">हर रिकॉर्ड का अपना ठिकाना</span>
+      </div>
+      <a id="vaultDownload" class="vault-download" href="../Tarana.zip" download hidden>Download ZIP <span aria-hidden="true">↓</span></a>
+    </header>
+    <div class="vault-hero" id="vaultContent">
+      <div class="vault-kicker"><span></span> THE PERSONAL ARCHIVE</div>
+      <h1 lang="hi">हर रिकॉर्ड का<br><em>अपना ठिकाना</em></h1>
+      <p>A calmer place for everything you own, pay for, and need to remember.</p>
+      <button class="vault-unlock" id="unlockBtn" type="button">Unlock your vault <span aria-hidden="true">↗</span></button>
+    </div>
+    <div class="vault-caption">
+      <span>01 / <span lang="hi">तराना</span></span><span><i aria-hidden="true"></i> <span id="vaultStatus" role="status">Vault sealed</span></span>
+    </div>
+    <button class="vault-skip" id="vaultSkip" type="button" hidden>Skip animation <span aria-hidden="true">→</span></button>
+  </main>
+
+  <section class="login-screen" id="loginScreen" aria-hidden="true">
+    <div class="login-art">
+      <div class="login-brand"><img class="brand-mark" src="tarana-wordmark.png" width="184" height="58" alt="तराना" lang="hi"><span class="brand-tagline" lang="hi">हर रिकॉर्ड का अपना ठिकाना</span></div>
+      <div class="login-copy">
+        <p>YOUR PERSONAL RECORD CONTROL CENTRE</p>
+        <h2>EVERYTHING<br>CONNECTED.<br><em>NOTHING LOST.</em></h2>
+        <small>Documents. Products. Payments. Subscriptions.<br>One secure place to keep the whole story.</small>
+      </div>
+      <div class="login-stamp">YOUR<br>RECORDS<br>STAY YOURS</div>
+    </div>
+    <form class="login-form">
+      <p class="eyebrow">VAULT ACCESS / DEMO</p>
+      <h1 id="loginTitle" tabindex="-1">WELCOME<br><em>BACK.</em></h1>
+      <p>Sign in to your <span lang="hi">तराना</span> space.</p>
+      <label>Email address
+        <input type="email" id="email" autocomplete="email" placeholder="you@example.com" value="bhavya@example.com" required>
+      </label>
+      <label>Password
+        <input type="password" id="password" autocomplete="off" placeholder="Enter any demo password" value="demo" required>
+      </label>
+      <div class="login-options">
+        <label class="remember"><input type="checkbox" id="remember" checked> Remember email in this tab</label>
+        <a href="#demo-reset" id="forgot">Reset demo login?</a>
+      </div>
+      <button class="btn dark full" id="login">UNLOCK MY RECORDS ↗</button>
+      <div class="demo-note">DEMO ACCESS · USE ANY EMAIL & PASSWORD</div>
+      <p class="security">Demo only · No password is sent or stored</p>
+    </form>
+  </section>
+
+  <script src="vault-scene.js"></script>
+  <script src="script.js"></script><script src="demo-controls.js"></script>
+</body>
+</html>
