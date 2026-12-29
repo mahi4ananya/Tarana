@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tarana Guard: guided demo</title>
+<style>*{box-sizing:border-box}body{font-family:system-ui,sans-serif;background:#f3e6c9;color:#191914;margin:0;padding:20px}main{max-width:1000px;margin:auto}
+#cap{background:#191914;color:#fbf2df;padding:18px;border-radius:12px;font-size:23px;min-height:100px}.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:16px 0}
+.box{background:#fff;border-radius:18px;padding:18px;min-height:330px}.box h2{margin-top:0}.row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #ddd;font-size:18px}
+.msg{padding:14px;border-radius:10px;margin-top:12px;font-size:19px;border-left:10px solid}.good{background:#e5f4e7;border-color:#23752f}.warn{background:#fdf0dc;border-color:#c26a12}.bad{background:#fbe4e2;border-color:#b3261e}
+button{font-size:19px;padding:12px 26px;border:0;border-radius:10px;background:#304c9c;color:#fff;cursor:pointer;margin-right:10px}@media(max-width:700px){.two{grid-template-columns:1fr}}</style></head>
+<body><main><h1>Tarana Guard: watch your AutoPays</h1><div id="cap" role="status"></div>
+<div class="two"><section class="box"><h2>📱 Your phone (pretend)</h2><div id="list"></div><div id="sms"></div></section><section class="box"><h2>🛡️ Tarana</h2><div id="out"></div></section></div>
+<button id="next">Next step</button><button id="again">Start again</button></main>
+<script>
+const A={'Netflix':649,'Spotify':119,'FitZone Gym':999,'Cloud Storage':130};
+// [caption, autopays switched off, bank SMS, colour, Tarana message]
+const S=[
+['You have 4 AutoPays. Money is taken from them automatically every month.',[],'','',''],
+['Netflix takes ₹649. You expected this.',[],'₹649 debited to Netflix','good','All fine. This is your Netflix AutoPay.'],
+['You cancel the Netflix AutoPay. Now only 3 are active.',['Netflix'],'','',''],
+['But Netflix takes ₹649 again! Tarana catches it.',['Netflix'],'₹649 debited to Netflix','bad','ALERT: Money was taken although the AutoPay is cancelled. Report it.'],
+['Next: you leave the gym, but forget to cancel its AutoPay. It takes ₹999.',['Netflix'],'₹999 debited to FitZone Gym','warn','WARNING: You left this gym, but its AutoPay is still ON. Cancel it and ask for a refund.'],
+['One tap prepares a complaint about the Netflix payment for your bank.',['Netflix'],'','good','Complaint ready: "₹649 was taken by Netflix after I cancelled the AutoPay. Please investigate." If you suspect fraud, call 1930.']];
+let i=0;
+function show(){const [c,off,m,col,t]=S[i];cap.textContent=`Step ${i+1} of ${S.length}: ${c}`;
+list.innerHTML=Object.entries(A).map(([n,a])=>`<div class="row"><b>${n} ₹${a}</b><span>${off.includes(n)?'❌ Cancelled':'✅ Active'}</span></div>`).join('');
+sms.innerHTML=m?`<div class="msg warn">💬 Bank SMS: ${m}</div>`:'';
+out.innerHTML=t?`<div class="msg ${col}">${t}</div>`:'<p>Watching your payments…</p>';
+next.disabled=i===S.length-1}
+next.onclick=()=>{i++;show()};again.onclick=()=>{i=0;show()};
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'&&i<S.length-1){i++;show()}});show();
+</script></body></html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DemoPay (simulation)</title>
+<style>*{box-sizing:border-box}body{font-family:system-ui,sans-serif;background:#dfe6f2;color:#14213d;margin:0;padding:16px}main{max-width:390px;margin:auto;background:#f6f8fc;border-radius:28px;overflow:hidden;box-shadow:0 8px 30px #0003}
+header{background:#4338ca;color:#fff;padding:22px}header b{font-size:22px}header h1{margin:14px 0 0;font-size:30px}section{background:#fff;margin:12px;padding:16px;border-radius:16px}h2{font-size:17px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.grid button{background:none;color:inherit;padding:4px;font-size:13px}.grid span{display:block;font-size:26px}
+button{border:0;border-radius:10px;background:#4338ca;color:#fff;padding:10px 14px;cursor:pointer}input{width:100%;padding:11px;margin-bottom:8px;border:1px solid #bbc;border-radius:10px;font:inherit}
+.row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid #eee}#msg{text-align:center;font-weight:600;min-height:20px}</style></head>
+<body><main><header><b>DemoPay</b> <small>practice app, no real money</small><br><h1>₹24,500</h1><small>Pretend balance</small></header>
+<section class="grid" id="tiles"></section>
+<section><h2>Subscribe to AutoPay</h2><form id="f"><input id="n" placeholder="Service name, e.g. FitZone Gym" required maxlength="30"><input id="a" type="number" min="1" step="1" placeholder="Monthly amount (₹)" required><button>Add AutoPay</button></form></section>
+<section><h2>My AutoPays</h2><div id="list"></div></section><p id="msg" role="status"></p></main>
+<script src="dp-data.js"></script><script>
+for(const [i,t] of [['📷','Scan'],['💸','Send'],['📱','Recharge'],['🧾','Bills']]){const b=document.createElement('button');b.innerHTML=`<span>${i}</span>${t}`;b.onclick=()=>msg.textContent=`${t} is not part of this demo.`;tiles.append(b)}
+function draw(){list.replaceChildren(...dpRead().map((p,i)=>{const r=document.createElement('div');r.className='row';const t=document.createElement('span');t.textContent=`${p.name} · ₹${p.amount}/month`;
+const b=document.createElement('button');b.textContent=p.active?'Cancel':'Cancelled';b.disabled=!p.active;b.onclick=()=>{const v=dpRead();v[i].active=false;dpSave(v);msg.textContent=`AutoPay cancelled for ${p.name}.`;draw()};r.append(t,b);return r}))}
+f.onsubmit=e=>{e.preventDefault();const name=n.value.trim().replace(/\s+/g,' '),amount=Math.round(Number(a.value)),v=dpRead();
+if(!name||!(amount>0))return;if(v.some(p=>p.active&&p.name.toLowerCase()===name.toLowerCase())){msg.textContent=`${name} already has an AutoPay.`;return}
+dpSave([...v.filter(p=>p.name.toLowerCase()!==name.toLowerCase()),{name,amount,active:true}]);f.reset();msg.textContent=`AutoPay added for ${name}.`;draw()};
+draw();
+</script></body></html>
